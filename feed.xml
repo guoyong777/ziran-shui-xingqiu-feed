@@ -7,7 +7,7 @@
         <link>https://www.ximalaya.com/album/135139304</link>
         <language>zh-cn</language>
         <copyright>自然睡星球@喜马拉雅FM</copyright>
-        <itunes:author>自然睡星球</itunes:author>
+        <itunes:author>阿眠和七七</itunes:author>
         <description>
             &lt;p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;"&gt;睡不着的时候，让阿眠和七七陪你慢慢聊。这是一档关于睡眠健康、音乐助眠、深度睡眠与睡眠科技的播客，每周一集，聊完接播 5 分钟助眠音乐，陪你自然入睡。本节目主持声音为 AI 合成。&lt;/p&gt;
         </description>
@@ -46,7 +46,7 @@
                 <itunes:image href="https://raw.githubusercontent.com/guoyong777/ziran-shui-xingqiu-feed/main/cover.jpg" />
                 <link>https://www.ximalaya.com/sound/1043145046</link>
                 <itunes:block>No</itunes:block>
-            </item>
+            <itunes:author>阿眠和七七</itunes:author></item>
             <item>
                 <itunes:episodeType>full</itunes:episodeType>
                     <itunes:episode>2</itunes:episode>
@@ -63,6 +63,6 @@
                 <itunes:image href="https://raw.githubusercontent.com/guoyong777/ziran-shui-xingqiu-feed/main/cover.jpg" />
                 <link>https://www.ximalaya.com/sound/1042981242</link>
                 <itunes:block>No</itunes:block>
-            </item>
+            <itunes:author>阿眠和七七</itunes:author></item>
     </channel>
 </rss>
