@@ -16,7 +16,7 @@
             <itunes:name>自然睡星球</itunes:name>
             <itunes:email>guoyong777@gmail.com</itunes:email>
         </itunes:owner>
-        <itunes:image href="https://raw.githubusercontent.com/guoyong777/ziran-shui-xingqiu-feed/main/cover-new-3000.jpg" />
+        <itunes:image href="https://raw.githubusercontent.com/guoyong777/ziran-shui-xingqiu-feed/main/cover.jpg" />
                 <itunes:category text="Health &amp; Fitness">
                 <itunes:category text="Alternative Health" />
                 </itunes:category>
@@ -43,7 +43,7 @@
                 <pubDate>Tue, 22 Dec 2026 02:41:52 GMT</pubDate>
                 <itunes:duration>08:53</itunes:duration>
                 <itunes:explicit>false</itunes:explicit>
-                <itunes:image href="https://raw.githubusercontent.com/guoyong777/ziran-shui-xingqiu-feed/main/cover-new-3000.jpg" />
+                <itunes:image href="https://raw.githubusercontent.com/guoyong777/ziran-shui-xingqiu-feed/main/cover.jpg" />
                 <link>https://www.ximalaya.com/sound/1043145046</link>
                 <itunes:block>No</itunes:block>
             </item>
@@ -60,7 +60,7 @@
                 <pubDate>Mon, 21 Dec 2026 12:43:55 GMT</pubDate>
                 <itunes:duration>09:10</itunes:duration>
                 <itunes:explicit>false</itunes:explicit>
-                <itunes:image href="https://raw.githubusercontent.com/guoyong777/ziran-shui-xingqiu-feed/main/cover-new-3000.jpg" />
+                <itunes:image href="https://raw.githubusercontent.com/guoyong777/ziran-shui-xingqiu-feed/main/cover.jpg" />
                 <link>https://www.ximalaya.com/sound/1042981242</link>
                 <itunes:block>No</itunes:block>
             </item>
