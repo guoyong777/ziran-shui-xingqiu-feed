@@ -1,0 +1,68 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:ns0="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <ns0:link href="https://raw.githubusercontent.com/guoyong777/ziran-shui-xingqiu-feed/main/feed.xml" type="application/rss+xml" rel="self" />
+        <title>自然睡星球</title>
+        <itunes:title>自然睡星球</itunes:title>
+        <link>https://www.ximalaya.com/album/135139304</link>
+        <language>zh-cn</language>
+        <copyright>自然睡星球@喜马拉雅FM</copyright>
+        <itunes:author>自然睡星球</itunes:author>
+        <description>
+            &lt;p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;"&gt;睡不着的时候，让阿眠和七七陪你慢慢聊。这是一档关于睡眠健康、音乐助眠、深度睡眠与睡眠科技的播客，每周一集，聊完接播 5 分钟助眠音乐，陪你自然入睡。本节目主持声音为 AI 合成。&lt;/p&gt;
+        </description>
+        <itunes:type>episodic</itunes:type>
+        <itunes:owner>
+            <itunes:name>自然睡星球</itunes:name>
+            <itunes:email>guoyong777@gmail.com</itunes:email>
+        </itunes:owner>
+        <itunes:image href="https://raw.githubusercontent.com/guoyong777/ziran-shui-xingqiu-feed/main/cover.jpg" />
+                <itunes:category text="Health &amp; Fitness">
+                <itunes:category text="Alternative Health" />
+                </itunes:category>
+                <itunes:category text="Music">
+                <itunes:category text="Music Commentary" />
+                </itunes:category>
+                <itunes:category text="Science">
+                <itunes:category text="Life Sciences" />
+                </itunes:category>
+        <itunes:explicit>false</itunes:explicit>
+        <itunes:block>No</itunes:block>
+        <itunes:complete>No</itunes:complete>
+
+            <item>
+                <itunes:episodeType>full</itunes:episodeType>
+                    <itunes:episode>1</itunes:episode>
+                <title>《自然睡星球》第一集：周末补觉，为什么越补越累？</title>
+                <itunes:title>《自然睡星球》第一集：周末补觉，为什么越补越累？</itunes:title>
+                <description>
+                    &lt;p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;" data-flag="normal"&gt;周末睡了个大懒觉，周一反而更困？阿眠和七七慢慢聊：补觉不是没用，但睡眠债不能一口气还清，睡到中午还会带来“社会时差”。温柔补觉的小方法，加上结尾五分钟助眠音乐，陪你慢慢安静下来。主持声音为 AI 合成。&lt;/p&gt;&lt;span&gt;&lt;br&gt;&lt;/span&gt;&lt;br&gt;
+                </description>
+                <enclosure length="10675725" type="audio/x-m4a" url="https://jt.ximalaya.com//GKwRIMAO_6aCAEH1MgURYHSN.m4a?channel=rss&amp;album_id=135139304&amp;track_id=1043145046&amp;uid=24417455&amp;jt=https://podcast.xmcdn.com/storages/2853-audiofreehighqps/F3/43/GKwRIMAO_6aCAEH1MgURYHSN.m4a" />
+                <guid>xmly_track_1043145046</guid>
+                <pubDate>Tue, 22 Dec 2026 02:41:52 GMT</pubDate>
+                <itunes:duration>08:53</itunes:duration>
+                <itunes:explicit>false</itunes:explicit>
+                <itunes:image href="https://raw.githubusercontent.com/guoyong777/ziran-shui-xingqiu-feed/main/cover.jpg" />
+                <link>https://www.ximalaya.com/sound/1043145046</link>
+                <itunes:block>No</itunes:block>
+            </item>
+            <item>
+                <itunes:episodeType>full</itunes:episodeType>
+                    <itunes:episode>2</itunes:episode>
+                <title>《自然睡星球》预热： 音乐助眠，到底有没有用？</title>
+                <itunes:title>《自然睡星球》预热： 音乐助眠，到底有没有用？</itunes:title>
+                <description>
+                    &lt;p style="color:#333333;font-weight:normal;font-size:16px;line-height:30px;font-family:Helvetica,Arial,sans-serif;hyphens:auto;text-align:justify;" data-flag="normal"&gt;阿眠和七七慢慢聊：音乐真的能助眠吗？用《盗梦空间》讲睡眠分期，深度睡眠越多越好吗？手环的深睡分数该怎么看？结尾有5分钟助眠音乐，可以放着慢慢睡。&lt;br&gt;&lt;/p&gt;
+                </description>
+                <enclosure length="11002283" type="audio/x-m4a" url="https://jt.ximalaya.com//GKwRIJIO_uIfAEP3JgURJuit.m4a?channel=rss&amp;album_id=135139304&amp;track_id=1042981242&amp;uid=24417455&amp;jt=https://podcast.xmcdn.com/storages/2262-audiofreehighqps/20/13/GKwRIJIO_uIfAEP3JgURJuit.m4a" />
+                <guid>xmly_track_1042981242</guid>
+                <pubDate>Mon, 21 Dec 2026 12:43:55 GMT</pubDate>
+                <itunes:duration>09:10</itunes:duration>
+                <itunes:explicit>false</itunes:explicit>
+                <itunes:image href="https://raw.githubusercontent.com/guoyong777/ziran-shui-xingqiu-feed/main/cover.jpg" />
+                <link>https://www.ximalaya.com/sound/1042981242</link>
+                <itunes:block>No</itunes:block>
+            </item>
+    </channel>
+</rss>
